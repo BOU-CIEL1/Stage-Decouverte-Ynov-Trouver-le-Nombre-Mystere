@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Devine le Nombre</title>
+    <style>
+        body { background: #121212; color: #fff; font-family: 'Segoe UI', sans-serif; text-align: center; padding: 50px; }
+        .card { background: #1e1e1e; padding: 30px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); display: inline-block; }
+        input { padding: 10px; font-size: 20px; border-radius: 5px; border: none; width: 80px; text-align: center; }
+        button { padding: 10px 20px; font-size: 18px; background: #6200ee; color: white; border: none; border-radius: 5px; cursor: pointer; margin-left: 10px; }
+        button:hover { background: #3700b3; }
+        #message { margin-top: 20px; font-size: 22px; font-weight: bold; min-height: 30px; }
+        .tentatives { color: #bbb; margin-top: 10px; }
+    </style>
+</head>
+<body>
+ 
+    <div class="card">
+        <h1>Trouve le nombre ! 🔢</h1>
+        <p>Je pense à un nombre entre 1 et 100...</p>
+ 
+        <input type="number" id="guess-input" placeholder="?">
+        <button onclick="verifier()">TESTER</button>
+ 
+        <div id="message"></div>
+        <div class="tentatives">Essais : <span id="compteur">0</span></div>
+        <button onclick="reset()" style="margin-top:20px; background:#444;">Rejouer</button>
+    </div>
+ 
+    <script>
+ 
+    </script>
+</body>
+</html>
